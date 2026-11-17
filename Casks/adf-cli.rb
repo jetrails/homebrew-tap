@@ -30,11 +30,11 @@ cask "adf-cli" do
     end
   end
 
-  version "0.0.19"
+  version "0.0.21"
 
   on_macos do
     on_arm do
-      sha256 "a13125c91cbedca4a42ab38bc378ddecb6d55b7bd4b9cf60575ebfc85aa990e9"
+      sha256 "19887b6e452a2233cd8d9ab7b98de054fb09fbfb70f9dc432414d8b0de3d8315"
       url "#{GitHubHelper.release_asset_url("#{version}", "adf-cli_#{version}_darwin_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -43,7 +43,7 @@ cask "adf-cli" do
         ]
     end
     on_intel do
-      sha256 "7fef61ecb5cbcd4217cb80f597c2cec415f454b8959473f56a0e63303740d14a"
+      sha256 "ca31c51d8ed11ec51cba3ffc92372b2bc984231438e02d5aa2acfe4df959601f"
       url "#{GitHubHelper.release_asset_url("#{version}", "adf-cli_#{version}_darwin_amd64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -54,7 +54,7 @@ cask "adf-cli" do
   end
   on_linux do
     on_arm do
-      sha256 "463d8617a05b268a0c2b6e510bcd72b7c18d84631cbbd8ba35b44636685ece81"
+      sha256 "a81572d290ba07dab78f91f34e58b9cf0ada87a5dc39ebaf31e2025670a0ebf3"
       url "#{GitHubHelper.release_asset_url("#{version}", "adf-cli_#{version}_linux_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -63,7 +63,7 @@ cask "adf-cli" do
         ]
     end
     on_intel do
-      sha256 "3dfe8f0bf7a010fb7073eca3fc179eed68c2cdf0a0ca1458558277afeff654ae"
+      sha256 "a5a145280eb94dd5a118cff772f9d2e104cb705b7cee7057468e9879cd85f330"
       url "#{GitHubHelper.release_asset_url("#{version}", "adf-cli_#{version}_linux_amd64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
